@@ -6,13 +6,19 @@ Videos of the Rover6 development prototype during workshop demonstrations and ou
 
 ## Contents
 
+- [Project walkthrough](#project-walkthrough)
 - [Outdoor Driving Demo](#outdoor-driving-demo)
 - [Curb Traversal](#curb-traversal)
 - [Hardware Overview](#hardware-overview)
+- [Cargo compartment](#cargo-compartment)
 - [Workshop Fabrication](#workshop-fabrication)
 - [Mapping and Route Planning](#mapping-and-route-planning)
 - [Load Demonstration](#load-demonstration)
 - [Driving and Maneuvering](#driving-and-maneuvering)
+
+## Project walkthrough
+
+The [four-minute walkthrough](https://www.youtube.com/watch?v=mCOm-aYAkxs) shows the [workshop and fabrication equipment](https://www.youtube.com/watch?v=mCOm-aYAkxs&t=25s) and the [prototype beside a map display](https://www.youtube.com/watch?v=mCOm-aYAkxs&t=77s). The team explains how the [operator can assist at a crossing](https://www.youtube.com/watch?v=mCOm-aYAkxs&t=127s). The business segment describes early estimates and the search for a first paying customer. See the [field test summary](test-results.md) for the reported route trials and the measurements still needed.
 
 ## Outdoor Driving Demo
 
@@ -31,6 +37,15 @@ https://github.com/user-attachments/assets/64afe0c8-857d-4f76-8a03-fc134440ae34
 https://github.com/user-attachments/assets/ae48deb0-185f-4f12-8b32-e3283be7f40b
 
 *Development prototype.* A workshop walkthrough shows the open body, six-wheel chassis and mechanical layout from side and front views.
+
+## Cargo compartment
+
+<p>
+  <img src="../media/rover6-cargo-bay-bottle.jpg" width="300" alt="Open Rover6 cargo compartment with a bottle standing inside for scale">
+  <img src="../media/rover6-cargo-bay-side.jpg" width="300" alt="Side view of Rover6 with the cargo lid raised">
+</p>
+
+Our workshop photos show the cargo compartment with the lid raised. We placed a **1.5 L bottle** inside for visual scale. We will measure usable internal dimensions with the lid closed and verify package fit, access and load limit during acceptance tests.
 
 ## Workshop Fabrication
 

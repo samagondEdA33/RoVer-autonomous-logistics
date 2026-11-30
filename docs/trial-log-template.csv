@@ -1,0 +1,1 @@
+run_id,record_source,started_at,timezone,build_revision,software_version,route_id,route_measurement_method,outbound_m,return_m,payload_description,payload_kg,surface_and_weather,dispatch_mode,run_outcome,intervention_count,intervention_notes,handoff_at,ready_for_next_run_at,battery_wh,evidence_url,notes

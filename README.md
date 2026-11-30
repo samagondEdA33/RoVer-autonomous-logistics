@@ -2,7 +2,9 @@
 
 We build Rover6 in Uzbekistan to carry orders between pickup and handoff points along mapped routes. Food delivery is our first use case. We’re looking for a café partner for our first paid pilot. The same platform can also be adapted for routine transport in warehouses and industrial facilities.
 
-[English presentation (PDF)](docs/rover-overview-en.pdf) · [Prototype demonstrations](docs/demonstrations.md) · [ROS 2 and ESP32 demo](jury_demo/README.md)
+[Development history](docs/development-history.md) · [Field test results](docs/test-results.md) · [Prototype demonstrations](docs/demonstrations.md) · [ROS 2 and ESP32 demo](jury_demo/README.md)
+
+[Tashkent market analysis](docs/tashkent-market.md) · [Pilot build and budget options](docs/pilot-build.md) · [Pilot metrics](docs/pilot-metrics.md)
 
 <p align="center">
   <img src="media/1.jpg" width="850" alt="Rover6 Autonomous Mobile Robot">
@@ -23,7 +25,7 @@ https://github.com/user-attachments/assets/35bc0364-f688-46a4-8c9d-c0f6164b4cb8
 
 Rover6 is currently at the **working MVP stage**.
 
-The robot is physically assembled and capable of autonomous navigation between points after initial mapping of the operating environment.
+We have demonstrated movement on asphalt, a low curb crossing, LiDAR mapping and route planning. We plan to measure repeatability on a mapped café route before starting paid operations.
 
 Current capabilities include:
 
@@ -71,13 +73,15 @@ Main components include:
 - Battery-powered architecture
 - Emergency Stop system
 
-Current platform weight is approximately **50 kg**.
+The prototype's estimated weight is about **50 kg**.
 
-The mechanical architecture is designed for further testing with payloads exceeding **100 kg**.
+We are still validating the safe payload limit. The [current field test summary](docs/test-results.md) explains the scope of the earlier load figures.
 
 ---
 
 ## 🧪 Field Testing
+
+The team reported trial runs on routes of approximately 600 m, 800 m and 1 km. One 600 m trial completed the handoff after assistance at an uncontrolled crossing. See [field test results](docs/test-results.md) for the reported outcomes and the remaining measurements.
 
 ### Curb Traversal
 
@@ -133,13 +137,11 @@ During the initial deployment, Rover6 maps its operating environment.
 
 After the map is created, the robot can localize itself and autonomously navigate between specified points without continuous human control.
 
-This makes Rover6 suitable for repetitive logistics operations in structured industrial environments.
-
 ---
 
 ## 🏭 Target Applications
 
-Rover6 is being developed for:
+Our first application is food delivery on mapped routes. We are also exploring routine transport in structured environments such as:
 
 - Manufacturing facilities
 - Warehouses
@@ -153,7 +155,7 @@ Rover6 is being developed for:
 
 ## 🎯 Project Goal
 
-The goal of Rover6 is to reduce the cost and human workload associated with repetitive internal logistics operations.
+The goal of Rover6 is to reduce the cost and human workload of repetitive deliveries. A café pilot would let us measure the time and operator effort involved.
 
 The platform is being developed as a locally engineered autonomous logistics solution for Uzbekistan with future expansion potential across Central Asia.
 
@@ -170,7 +172,7 @@ Current development focus:
 - Reliability testing
 - Payload testing
 - Obstacle-handling validation
-- Industrial pilot preparation
+- Café pilot preparation
 - Commercialization
 
 Watch the [prototype load demonstration](docs/demonstrations.md#load-demonstration) and [driving and maneuvering test](docs/demonstrations.md#driving-and-maneuvering).
@@ -179,7 +181,7 @@ Watch the [prototype load demonstration](docs/demonstrations.md#load-demonstrati
 
 ## 🇺🇿 Developed in Uzbekistan
 
-Rover6 is designed and developed in Uzbekistan as an autonomous robotics platform for industrial logistics.
+Rover6 is designed and developed in Uzbekistan for delivery on mapped routes.
 
 ---
 
@@ -195,11 +197,11 @@ Some production source code, hardware configurations and proprietary components 
 
 We are a team from Uzbekistan building an autonomous robot that carries orders along mapped routes.
 
-[View the English presentation (PDF)](docs/rover-overview-en.pdf)
+[Earlier English presentation (archived PDF)](docs/rover-overview-en.pdf). It includes preliminary load and test figures. See the [current field test summary](docs/test-results.md) for the evidence and measurement gaps behind those claims.
 
 ### How We Started
 
-We started with the chassis. We designed and built a six-wheel platform in Uzbekistan, then refined the mechanics, navigation, and controls over six versions. Along the way, we completed around 200 test deliveries. **Rover6** is our current working prototype, with autonomous navigation and a dedicated cargo compartment.
+We started by building a six-wheel chassis in Uzbekistan and refined the mechanics, navigation and controls across six prototype versions. Rover6 is our current build. We develop the software and mechanical design in-house. See the [development history](docs/development-history.md) and [field test results](docs/test-results.md) for workshop evidence and reported outcomes.
 
 <p align="center">
   <img src="media/rover-build-frame.jpg" height="280" alt="Early RoVer frame on a workshop bench">
